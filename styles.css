@@ -112,3 +112,11 @@
   .hero-name { font-size: clamp(44px, 12vw, 70px) !important; }
   .hero-art { display: block; width: 100%; min-height: 250px; height: 280px; margin-top: 24px; }
 }
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&display=swap');
+
+.metric > strong {
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+}
